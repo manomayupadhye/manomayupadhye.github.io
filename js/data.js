@@ -87,7 +87,7 @@ window.SITE = {
     ],
     // Optional. Leave empty [] to hide. Example:
     // { when: "2024", what: "UI Intern", where: "Centre for Railway Information Systems" }
-    timeline: [],
+    timeline: []
   },
 
 
@@ -165,7 +165,7 @@ window.SITE = {
       hero:    "images/project0-sabersonic-darkreveal.png",
       gallery: [
          "images/project0-sabersonic-pitching.JPG",
-         "images/project0-sabersonic-sabercloseupscreen.png,
+         "images/project0-sabersonic-sabercloseupscreen.png",
          "images/project0-sabersonic-soniccloseupstop.png"
       ],
       year:  "2026",
