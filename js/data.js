@@ -87,7 +87,7 @@ window.SITE = {
     ],
     // Optional. Leave empty [] to hide. Example:
     // { when: "2024", what: "UI Intern", where: "Centre for Railway Information Systems" }
-    timeline: []
+    timeline: [],
   },
 
 
