@@ -179,19 +179,19 @@ window.SITE = {
       subtitle: "An underwater ROV for aquaculture",
       section:  "design",
       tags:     ["Product Design", "Electronics Design"],
-      summary:  "Research-led design to build a submarine around an ESP32 microcontroller.",
+      summary:  "Research-led design to build an underwater ROV for underwater agriculture.",
       description: [
-        "The idea was to create an ROV/submarine from scratch using an ESP32 microcontroller and motor drivers.",
-        "It was an exercise in creating a waterproof, underwater ROV with its own custom lead-screw buoyancy system.",
-        "It was a duo project, where I handled the electronics design and also helped with the chassis."
+        "The idea was to create an underwater ROV that can be used as a tool by aquaculture farmers.",
+        "I was a part of a team working on this for the AgriHackathon, where the idea was that this ROV would be used to monitor plant growth, detect pH level imbalances, and be used for inspections amongst other tasks",
+        "My responsibilities for this project primarily worked on ideating and modelling the design, based roughly on the body of a lobster/langoustine. I also helped with the electronics setup- which was a split processing module with a Raspberry Pi4B and an Arduino Nano."
       ],
-      cover:   "images/project4-submarine-renderside.png",
-      hero:    "images/project4-submarine-renderside.png",
+      cover:   "images/project4-karkinos-revealdark.png",
+      hero:    "images/project4-karkinos-reveallight.png",
       gallery: [
-        "images/project4-submarine-electronics-v2.png",
-        "images/project4-submarine-sketches-v2.png"
+        "images/project4-karkinos-internals-closeup.png",
+        "images/project4-karkinos-frontview.png"
       ],
-      year:  "2025",
+      year:  "2026",
       role:  "CAD Modeller, Electronics Engineer",
       tools: "Fusion 360, Arduino IDE, Electronics",
       featured: true
