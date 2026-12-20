@@ -82,7 +82,7 @@ window.SITE = {
       },
       {
         heading: "Tools & craft",
-        items: ["Fusion 360 / Onshape", "ANSYS / SimScale", "Figma", "Affinity Suite", "HTML / CSS / JS", "Woodworking"]
+        items: ["Fusion 360 / Onshape", "ANSYS / SimScale", "Keyshot / Vizcom", "Figma / Affinity Suite", "HTML / CSS / JS", "Woodworking"]
       }
     ],
     // Optional. Leave empty [] to hide. Example:
