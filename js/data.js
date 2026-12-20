@@ -152,28 +152,31 @@ window.SITE = {
 
     {
       title:    "Saber & Sonic",
-      subtitle: "Highway DC chargers",
+      subtitle: "Highway DC Fast chargers",
       section:  "design",
       tags:     ["Product Design", "Electric Mobility"],
-      summary:  "[Replace with one or two sentences about the chargers.]",
+      summary:  "Designing Highway EV chargers that are more human",
       description: [
-        "[Replace: the brief. What were the Saber and Sonic chargers for, and who were they for?]",
-        "[Replace: the process, your research, ideation and CAD.]",
-        "[Replace: the outcome and what you personally did.]"
+        "The brief for this project was to create an ergonomically improved 240kW DC charger for one of India's largest EV Charger manufacturers.",
+        "I was part of a 4 person team where I primarily worked on CAD Modelling that dealt with surfacing and constraints, along with working on project management, rendering, and ideations. ",
+        "The end result was the Saber 240kW cabinet charger and the Sonic 300 kW satellite charging system. Both of these chargers were improved directions for user touchpoints, solving issues with understanding charger availability, handling fatigue, and frustrating user interfaces."
       ],
-      folder:  "images/saber-sonic/",
-      cover:   "cover.jpg",
-      hero:    "hero.jpg",
-      gallery: [],
-      year:  "",
-      role:  "",
-      tools: "",
+      cover:   "images/project0-sabersonic-darkreveal.png",
+      hero:    "images/project0-sabersonic-darkreveal.png",
+      gallery: [
+         "images/project0-sabersonic-pitching.JPG",
+         "images/project0-sabersonic-sabercloseupscreen.png,
+         "images/project0-sabersonic-soniccloseupstop.png"
+      ],
+      year:  "2026",
+      role:  "CAD Modeller, Project Manager",
+      tools: "Fusion 360, Keyshot, Vizcom",
       featured: true
     },
 
     {
       title:    "Project Karkinos",
-      subtitle: "An underwater ROV",
+      subtitle: "An underwater ROV for aquaculture",
       section:  "design",
       tags:     ["Product Design", "Electronics Design"],
       summary:  "Research-led design to build a submarine around an ESP32 microcontroller.",
