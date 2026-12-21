@@ -236,8 +236,8 @@ window.SITE = {
       hero:    "images/project2-banyanbloom-photos-lightbg.JPG",
       gallery: [
         "images/project2-banyanbloom-photos-darkbg.JPG",
-        "images/project2-banyanbloom-render-front.jpg",
-        "images/project2-banyanbloom-render-topleft.jpg"
+        "images/project2-banyanbloom-photos-measuring.jpeg",
+        "images/project2-banyanbloom-pitching.jpeg"
       ],
       year:  "2026",
       role:  "CAD Modeller, Woodworker",
@@ -283,9 +283,9 @@ window.SITE = {
       cover:   "cover.jpg",
       hero:    "hero.jpg",
       gallery: [],
-      year:  "",
-      role:  "",
-      tools: ""
+      year:  "2018-2024",
+      role:  "Aerodynamicist",
+      tools: "ANSYS Fluent, SimScale, Fusion360, OnShape"
     },
 
 
