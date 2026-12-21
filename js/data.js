@@ -179,7 +179,7 @@ window.SITE = {
       subtitle: "An underwater ROV for aquaculture",
       section:  "design",
       tags:     ["Product Design", "Electronics Design"],
-      summary:  "Research-led design to build an underwater ROV for underwater agriculture.",
+      summary:  "Research-led design to build an underwater ROV for underwater farming.",
       description: [
         "The idea was to create an underwater ROV that can be used as a tool by aquaculture farmers.",
         "I was a part of a team working on this for the AgriHackathon, where the idea was that this ROV would be used to monitor plant growth, detect pH level imbalances, and be used for inspections amongst other tasks",
@@ -229,8 +229,8 @@ window.SITE = {
       summary:  "A design sprint focused on creating furniture inspired by the work of Antoni Gaudí, through the lens of Indian culture.",
       description: [
         "This project stemmed from a furniture design hackathon set by the furniture design company Meuble Craftsmen Co., in partnership with my university, to design furniture inspired by Gaudí's design principles that could be sold in Barcelona.",
-        "The idea we had was to make a bar stand inspired by the shape of fungi and the banyan tree, which is a key part of Indian culture.",
-        "The cabinet has a main cavity which is used for storing bottles of alcohol, and there are two shelves on top in the shape of leaves to hold wine glasses and spirits glasses, along with a surface for mixing."
+        "The idea we had was to make a bar stand inspired by the shape of fungi and the banyan tree, which is a key part of Indian culture. The cabinet has a main cavity which is used for storing bottles of alcohol, and there are two shelves on top in the shape of leaves to hold wine glasses and spirits glasses, along with a surface for mixing.",
+        "We pitched the idea to the director of Meuble Craftsmen Co on the last day- and we ended up with third place in the hackathon. "
       ],
       cover:   "images/project2-banyanbloom-photos-lightbg.JPG",
       hero:    "images/project2-banyanbloom-photos-lightbg.JPG",
@@ -273,18 +273,22 @@ window.SITE = {
       subtitle: "Engineering and simulation work",
       section:  "design",
       tags:     ["Engineering", "Simulation"],
-      summary:  "[Replace with one or two sentences about your engineering / CFD work.]",
+      summary:  "Projects where I worked on Aerodynamics and created simulations using CFD software",
       description: [
-        "[Replace: an intro to the engineering and simulation work that sits beside your design practice.]",
-        "[Replace: what you simulated or built, and the tools you used (for example ANSYS or SimScale).]",
-        "[Replace: what you learned or what changed as a result.]"
+        "This is a collection of work from my Extended Essay during my IB and Formula1 in Schools work.",
+        "My Extended Essay was in the subject of Design Technology, where I explored an optimisation problem on the Mumbai local train- which was the Bombardier EMU. I made various changes to the front fascia and recorded the effects using ANSYS Fluent. I learnt a lot about bluff body aerodynamics through this project.",
+        "On the F1 in School side of things, I was a member of Team Diavolo. I worked as the Aerodynamicist and Sponsorship Manager. I tested all of our iterations using SimScale, which was our sponsor. The car I signed off on, Hades, went on to get us second runner's up in West India Finals."
       ],
-      folder:  "images/outside-design/",
-      cover:   "cover.jpg",
-      hero:    "hero.jpg",
-      gallery: [],
+      cover:   "images/project7-trainbody-testbed5.png",
+      hero:    "images/project7-trainbody-testbed5.png",
+      gallery: [
+         "images/project7-trainbodies.png",
+         "images/project7-simularesults.png",
+         "images/project7-f1s-hadessim.png",
+         "iamges/project7-f1s-natssim.png"
+      ],
       year:  "2018-2024",
-      role:  "Aerodynamicist",
+      role:  "Aerodynamicist, CAD Modeller",
       tools: "ANSYS Fluent, SimScale, Fusion360, OnShape"
     },
 
