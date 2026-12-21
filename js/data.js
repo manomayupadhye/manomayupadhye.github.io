@@ -39,7 +39,7 @@ window.SITE = {
     meta: [
       { label: "Discipline", value: "Industrial design" },
       { label: "Focus",      value: "Product · Furniture · Interface" },
-      { label: "Index",      value: "{count} case studies" }
+      { label: "Index",      value: "{count} Projects" }
     ],
 
     // Three short statements under the headline. Rewrite these in your own words.
