@@ -285,7 +285,7 @@ window.SITE = {
          "images/project7-trainbodies.png",
          "images/project7-simularesults.png",
          "images/project7-f1s-hadessim.png",
-         "iamges/project7-f1s-natssim.png"
+         "images/project7-f1s-natssim.png"
       ],
       year:  "2018-2024",
       role:  "Aerodynamicist, CAD Modeller",
