@@ -38,7 +38,7 @@ window.SITE = {
     // Small info strip under the headline. {count} becomes the number of projects.
     meta: [
       { label: "Discipline", value: "Industrial design" },
-      { label: "Focus",      value: "Product · Furniture · Interface" },
+      { label: "Focus",      value: "Automotive · Tech · Electronics" },
       { label: "Index",      value: "{count} Projects" }
     ],
 
