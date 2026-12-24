@@ -207,7 +207,7 @@
     const list = feat.length ? feat : projects.slice(0, 4);
     if (list.length) {
       html += '<section class="section section--paper work">' +
-        label('[ 01 ] Selected work', '<a href="#/projects">All projects ' + ARROW + '</a>') +
+        label('Selected work', '<a href="#/projects">All projects ' + ARROW + '</a>') +
         '<div class="work__grid">' +
         list.map((p, i) => card(p, { square: i % 4 === 1 || i % 4 === 2, delay: (i % 2) * 120 })).join('') +
         '</div></section>';
@@ -221,7 +221,7 @@
 
     // Call to action
     const C = SITE.contact || {};
-    html += '<section class="section cta">' + label('[ 02 ] Contact') +
+    html += '<section class="section cta">' + label('Contact') +
       '<a class="cta__link display reveal" href="#/contact"><span>' + esc(C.heading || 'Get in touch.') + '</span>' + ARROW + '</a>' +
       (C.subtext ? '<p class="cta__sub reveal">' + tx(C.subtext) + '</p>' : '') + '</section>';
 
