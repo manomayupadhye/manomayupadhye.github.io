@@ -165,6 +165,7 @@ window.SITE = {
       hero:    "images/project0-sabersonic-darkreveal.png",
       gallery: [
          "images/project0-sabersonic-pitching.JPG",
+         "images/project0-sabersonic-sketchdevelopments.png",
          "images/project0-sabersonic-sabercloseupscreen.png",
          "images/project0-sabersonic-soniccloseupstop.png"
       ],
@@ -189,6 +190,7 @@ window.SITE = {
       hero:    "images/project4-karkinos-reveallight.png",
       gallery: [
         "images/project4-karkinos-internals-closeup.png",
+         "images/project4-karkinos-sketchdevelopments.png",
         "images/project4-karkinos-frontview.png"
       ],
       year:  "2026",
@@ -236,6 +238,7 @@ window.SITE = {
       hero:    "images/project2-banyanbloom-photos-lightbg.JPG",
       gallery: [
         "images/project2-banyanbloom-photos-darkbg.JPG",
+         "images/project2-banyanbloom-sketchdevelopments.png",
         "images/project2-banyanbloom-photos-measuring.jpeg",
         "images/project2-banyanbloom-pitching.jpeg"
       ],
